@@ -1,6 +1,23 @@
 {
   "packages": {
     "wordpress/wordpress": {
+      "7.2": {
+      	"name": "wordpress/wordpress",
+        "type": "webroot",
+        "version": "7.2",
+        "dist": {
+          "url": "https://wordpress.org/wordpress-7.2-no-content.zip",
+          "type": "zip"
+        },
+        "source": {
+          "url" : "https://github.com/WordPress/WordPress",
+          "type": "git",
+          "reference": "7.2"
+        },
+        "require": {
+          "fancyguy/webroot-installer": "^1.0"
+        }
+      },
       "7.1.5": {
       	"name": "wordpress/wordpress",
         "type": "webroot",
@@ -1679,23 +1696,6 @@
           "url" : "https://github.com/WordPress/WordPress",
           "type": "git",
           "reference": "6.4.2"
-        },
-        "require": {
-          "fancyguy/webroot-installer": "^1.0"
-        }
-      },
-      "6.4.1": {
-      	"name": "wordpress/wordpress",
-        "type": "webroot",
-        "version": "6.4.1",
-        "dist": {
-          "url": "https://wordpress.org/wordpress-6.4.1-no-content.zip",
-          "type": "zip"
-        },
-        "source": {
-          "url" : "https://github.com/WordPress/WordPress",
-          "type": "git",
-          "reference": "6.4.1"
         },
         "require": {
           "fancyguy/webroot-installer": "^1.0"
